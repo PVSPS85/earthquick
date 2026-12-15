@@ -1,0 +1,15 @@
+{
+  "lastSyncAt": "2026-12-15T17:34:25.176Z",
+  "lastHistoricalImportAt": "2026-12-15T17:34:02.588Z",
+  "lastRecentSyncAt": "2026-12-15T17:34:25.175Z",
+  "lastSummary": {
+    "type": "recent",
+    "totalFetched": 2340,
+    "valid": 2340,
+    "inserted": 1845,
+    "updated": 495,
+    "skippedDuplicates": 0,
+    "failedCount": 0,
+    "failed": []
+  }
+}
